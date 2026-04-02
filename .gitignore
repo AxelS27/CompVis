@@ -1,0 +1,26 @@
+# Python temp files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Minesweeper Log and Debug Images
+# (Agar repo tidak bengkak karena gambar live screenshot)
+live_board_view.png
+refined_board_preview.png
+debug_templates/
+cell_*.png
+latest_matrix.txt
+
+# IDE / Editors
+.vscode/
+.idea/
+
+# Images (Don't push random screenshots)
+*.png
+!templates/*.png
